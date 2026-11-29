@@ -9,8 +9,8 @@
     {
       "title": "Quran",
       "name": "Quran",
-      "stream_url": "http://m.youtube.com/watch?v=ANvrwflW-BY",
-      "url": "http://m.youtube.com/watch?v=ANvrwflW-BY",
+      "stream_url": "http://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8",
+      "url": "http://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8",
       "referer": "",
       "drm_key": "",
       "user_agent": "",
