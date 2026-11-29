@@ -20,8 +20,8 @@
     {
       "title": "KURDISTAN TV",
       "name": "KURDISTAN TV",
-      "stream_url": "https://5a3ed7a72ed4b.streamlock.net/live/SMIL:myStream.smil/playlist.m3u8",
-      "url": "https://5a3ed7a72ed4b.streamlock.net/live/SMIL:myStream.smil/playlist.m3u8",
+      "stream_url": "http://5a3ed7a72ed4b.streamlock.net/live/_definst_/myStream/playlist.m3u8",
+      "url": "http://5a3ed7a72ed4b.streamlock.net/live/_definst_/myStream/playlist.m3u8",
       "referer": "",
       "drm_key": "",
       "user_agent": "",
