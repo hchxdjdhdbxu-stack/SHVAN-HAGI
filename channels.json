@@ -207,8 +207,8 @@
     {
       "title": "KURDMAX SHOW SORANI",
       "name": "KURDMAX SHOW SORANI",
-      "stream_url": "http://ztv01.info:8080/play/live.php?mac=00:1A:79:6E:2A:20&stream=802123&extension=m3u8",
-      "url": "http://ztv01.info:8080/play/live.php?mac=00:1A:79:6E:2A:20&stream=802123&extension=m3u8",
+      "stream_url": "http://cf-dana.com:8080/live/moseeda11/943720689172/403784.ts",
+      "url": "http://cf-dana.com:8080/live/moseeda11/943720689172/403784.ts",
       "referer": "",
       "drm_key": "",
       "user_agent": "",
