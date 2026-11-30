@@ -1250,6 +1250,17 @@
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVmN5SZY4ESgYfg7BSrV3_lR0o0b1SiYyNcrRR1kGePw&s=10"
     },
     {
+      "title": "SIMA SPORT ",
+      "name": "SIMA SPORT ",
+      "stream_url": "http://cf-dana.com:8080/live/moseeda11/943720689172/392629.ts",
+      "url": "http://cf-dana.com:8080/live/moseeda11/943720689172/392629.ts",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "SPORTS",
+      "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_18105710.png?v=1"
+    },
+    {
       "title": "SPORT",
       "name": "SPORT",
       "stream_url": "http://nocable.cc:8080/live/zDRG05/407301/10454.m3u8",
@@ -1270,17 +1281,6 @@
       "user_agent": "",
       "category": "SPORTS",
       "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_18105734.png?v=1"
-    },
-    {
-      "title": "SIMA SPORT ",
-      "name": "SIMA SPORT ",
-      "stream_url": "http://cf-dana.com:8080/live/moseeda11/943720689172/392629.ts",
-      "url": "http://cf-dana.com:8080/live/moseeda11/943720689172/392629.ts",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "SPORTS",
-      "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_18105710.png?v=1"
     },
     {
       "title": "Bein sport 1 4k",
