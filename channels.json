@@ -1734,17 +1734,6 @@
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRreZEXWZSbFmCDdkRsRLKkonbTQiLOG7Od13V2sDSVzw&s"
     },
     {
-      "title": "Alrabiaa",
-      "name": "Alrabiaa",
-      "stream_url": "http://rahmmax.org:2052/live/21116253178258/14909458224355/5285.ts",
-      "url": "http://rahmmax.org:2052/live/21116253178258/14909458224355/5285.ts",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "AR_SPORT",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHeoFBlrhzI-DBL5js2Ry3v2nPcsOaWo2rXuEkI5n9qQ&s=10"
-    },
-    {
       "title": "شاهد sport 1",
       "name": "شاهد sport 1",
       "stream_url": "http://shahid-sports-1-enc.edgenextcdn.net/out/v1/0169cfa282614ebe97ef0201da87bb04/index.mpd?|drmScheme=clearkey&drmLicense=ab081a704aad41829b1123b09b6ecafd:dd51609092fff15e68b91debf5d591f9",
@@ -1974,6 +1963,17 @@
       "user_agent": "",
       "category": "AR_CHENEL",
       "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17904747.png?v=1"
+    },
+    {
+      "title": "Alrabiaa",
+      "name": "Alrabiaa",
+      "stream_url": "http://rahmmax.org:2052/live/21116253178258/14909458224355/5285.ts",
+      "url": "http://rahmmax.org:2052/live/21116253178258/14909458224355/5285.ts",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "الاخبار NEWS",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHeoFBlrhzI-DBL5js2Ry3v2nPcsOaWo2rXuEkI5n9qQ&s=10"
     },
     {
       "title": "الحدث alarabiya",
