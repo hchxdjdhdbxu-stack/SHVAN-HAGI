@@ -381,15 +381,15 @@
       "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17630246.png?v=5"
     },
     {
-      "title": "Hakkari tv",
-      "name": "Hakkari tv",
-      "stream_url": "http://cdn-hakkaritv.yayin.com.tr/hakkaritv/hakkaritv/playlist.m3u8",
-      "url": "http://cdn-hakkaritv.yayin.com.tr/hakkaritv/hakkaritv/playlist.m3u8",
+      "title": "SIMA TV",
+      "name": "SIMA TV",
+      "stream_url": "http://cf-dana.com:8080/live/moseeda11/943720689172/392765.m3u8",
+      "url": "http://cf-dana.com:8080/live/moseeda11/943720689172/392765.m3u8",
       "referer": "",
       "drm_key": "",
       "user_agent": "",
       "category": "KURD TV",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJzxk5ejy5pJFTsGoB4GhKJWi_88nRmgihUqxV0gg3Cw&s=10"
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmduNT6SN_GiihFAVCTOyXhcE9Dc4hD-WoG6c-wVO56Q&s"
     },
     {
       "title": "Biner tv",
