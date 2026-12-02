@@ -317,8 +317,8 @@
     {
       "title": "Ld nujin",
       "name": "Ld nujin",
-      "stream_url": "http://s21tv.co/live/809933047584/316247341655/807671.m3u8",
-      "url": "http://s21tv.co/live/809933047584/316247341655/807671.m3u8",
+      "stream_url": "http://185.191.126.127:8080/get.php?username=bk0515&password=1291875687&type=m3u_plus",
+      "url": "http://185.191.126.127:8080/get.php?username=bk0515&password=1291875687&type=m3u_plus",
       "referer": "",
       "drm_key": "",
       "user_agent": "",
