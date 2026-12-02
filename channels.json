@@ -317,8 +317,8 @@
     {
       "title": "Ld nujin",
       "name": "Ld nujin",
-      "stream_url": "http://185.191.126.127:8080/get.php?username=bk0515&password=1291875687&type=m3u_plus",
-      "url": "http://185.191.126.127:8080/get.php?username=bk0515&password=1291875687&type=m3u_plus",
+      "stream_url": "http://cf-dana.com:8080/live/moseeda11/943720689172/392753.m3u8",
+      "url": "http://cf-dana.com:8080/live/moseeda11/943720689172/392753.m3u8",
       "referer": "",
       "drm_key": "",
       "user_agent": "",
