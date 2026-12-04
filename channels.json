@@ -1096,17 +1096,6 @@
       "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17872692.png?v=3"
     },
     {
-      "title": "ZAXO SPORT ",
-      "name": "ZAXO SPORT ",
-      "stream_url": "http://183.giatvcdn.com/giatv/giatv-stv/Zaxosport/playlist.m3u8",
-      "url": "http://183.giatvcdn.com/giatv/giatv-stv/Zaxosport/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "SPORTS",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcUnE3bgisztMWkooA67I3CvoLfRCpjgr_2lvIzeekqw&s=10"
-    },
-    {
       "title": "AVA SPORT",
       "name": "AVA SPORT",
       "stream_url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/601394.ts",
@@ -1118,6 +1107,17 @@
       "logo": "https://yt3.googleusercontent.com/0pErwVKHOLL4A2SVdzpTcdC1H7-lE7-5-nqacA38xYF16A1_f247dXYkHS6EiQHkSYlVvA8C0Q=s900-c-k-c0x00ffffff-no-rj"
     },
     {
+      "title": "ZAXO SPORT ",
+      "name": "ZAXO SPORT ",
+      "stream_url": "http://183.giatvcdn.com/giatv/giatv-stv/Zaxosport/playlist.m3u8",
+      "url": "http://183.giatvcdn.com/giatv/giatv-stv/Zaxosport/playlist.m3u8",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "SPORTS",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcUnE3bgisztMWkooA67I3CvoLfRCpjgr_2lvIzeekqw&s=10"
+    },
+    {
       "title": "Dasnya sport ",
       "name": "Dasnya sport ",
       "stream_url": "http://cf-dana.com:8080/live/moseeda11/943720689172/392642.ts",
@@ -1127,6 +1127,17 @@
       "user_agent": "",
       "category": "SPORTS",
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ07CZUTYIqxj7ayUzKallV6wzyOZ6n_w8h7ALDWNMxEA&s=10"
+    },
+    {
+      "title": "NRT-SPORT ",
+      "name": "NRT-SPORT ",
+      "stream_url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/601396.ts",
+      "url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/601396.ts",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "SPORTS",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-jCjj8PwO6JUNAYnBndctc6SP-NV1LTMGkrA36pjY6w&s=10"
     },
     {
       "title": "LD SPORT ",
@@ -1149,17 +1160,6 @@
       "user_agent": "",
       "category": "SPORTS",
       "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_18105710.png?v=1"
-    },
-    {
-      "title": "NRT-SPORT ",
-      "name": "NRT-SPORT ",
-      "stream_url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/601396.ts",
-      "url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/601396.ts",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "SPORTS",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-jCjj8PwO6JUNAYnBndctc6SP-NV1LTMGkrA36pjY6w&s=10"
     },
     {
       "title": "Duhok sport 1",
