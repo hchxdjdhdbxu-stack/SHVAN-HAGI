@@ -1052,6 +1052,17 @@
       "logo": ""
     },
     {
+      "title": "One World",
+      "name": "One World",
+      "stream_url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/601483.ts",
+      "url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/601483.ts",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "KURD TV",
+      "logo": "https://www.appcreator24.com/srv/imgs/cards/temp/1011.png?ts=1796510277955"
+    },
+    {
       "title": "Zagros 24",
       "name": "Zagros 24",
       "stream_url": "https://ameditv.ai.studio/api/proxy?url=http%3A%2F%2Fhlspackager.akamaized.net%2Flive%2FDB%2FZAGROS_24%2FHLS%2FZAGROS_24-avc1_2500000%3D10002%2Cmp4a_128000%3D20000.m3u8",
@@ -1083,17 +1094,6 @@
       "user_agent": "",
       "category": "KURD TV",
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuzhdb2ryVs7lGmwOwLYYq3MSz6K9fo-TFI6ljRxK1vw&s=10"
-    },
-    {
-      "title": "One World",
-      "name": "One World",
-      "stream_url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/601483.ts",
-      "url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/601483.ts",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "KURD TV",
-      "logo": "https://www.appcreator24.com/srv/imgs/cards/temp/1011.png?ts=1796510277955"
     },
     {
       "title": "RENG Music",
