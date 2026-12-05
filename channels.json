@@ -733,6 +733,17 @@
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt5dI2ThercHfhk_KCjQgo3y-UP4T1DmVKeC318bOCSD7c0v1GoVuWkQM&s=10"
     },
     {
+      "title": "RENG Music",
+      "name": "RENG Music",
+      "stream_url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/601484.ts",
+      "url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/601484.ts",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "KURD TV",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpPO4CmIzr-FvK_msNUFNWouQpwDF1krqnL-Sv9LdplA&s=10"
+    },
+    {
       "title": "BNAR Movies",
       "name": "BNAR Movies",
       "stream_url": "https://cdn.karwan.tv/bnar-movies/index.m3u8",
@@ -764,17 +775,6 @@
       "user_agent": "",
       "category": "KURD TV",
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzOe2p4bxb__Ui2rcu1nLVYvCTU6wvX5IXjdqgIGGpNQ&s=10"
-    },
-    {
-      "title": "RENG Music",
-      "name": "RENG Music",
-      "stream_url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/601484.ts",
-      "url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/601484.ts",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "KURD TV",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpPO4CmIzr-FvK_msNUFNWouQpwDF1krqnL-Sv9LdplA&s=10"
     },
     {
       "title": "RANYA CITY",
