@@ -1030,6 +1030,17 @@
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0DpQXgeIjM-tcaRTsZn9dMc_chRUAIjtKB__PcRiAdw&s=10"
     },
     {
+      "title": "Native tv",
+      "name": "Native tv",
+      "stream_url": "http://nativetv.zemmedya.online/hls/yayin/index.m3u8",
+      "url": "http://nativetv.zemmedya.online/hls/yayin/index.m3u8",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "KURD TV",
+      "logo": ""
+    },
+    {
       "title": "Jin tv",
       "name": "Jin tv",
       "stream_url": "https://live.jintv.org/medialive/jintv.m3u8",
@@ -1083,17 +1094,6 @@
       "user_agent": "",
       "category": "KURD TV",
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyv4MLtPwMwxBoF6jdaaHjYV1n3M_6yRijdQFesz6eaA&s=10"
-    },
-    {
-      "title": "Native tv",
-      "name": "Native tv",
-      "stream_url": "http://nativetv.zemmedya.online/hls/yayin/index.m3u8",
-      "url": "http://nativetv.zemmedya.online/hls/yayin/index.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "KURD TV",
-      "logo": ""
     },
     {
       "title": "Derin",
