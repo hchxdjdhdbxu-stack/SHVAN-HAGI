@@ -711,17 +711,6 @@
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCoS4tR5ibViW17NSaSUnfuVY9p2N_Mgxjs6_7yKF20z3UwOBHqsrueQBj&s=10"
     },
     {
-      "title": "MMN SHOW",
-      "name": "MMN SHOW",
-      "stream_url": "http://mmn.mypsx.net:1935/live/mmnhddshow/playlist.m3u8",
-      "url": "http://mmn.mypsx.net:1935/live/mmnhddshow/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "KURD TV",
-      "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17737280.png?v=4"
-    },
-    {
       "title": "AVAR TV",
       "name": "AVAR TV",
       "stream_url": "http://avrstream.com:1935/live/AvarTv/playlist.m3u8",
@@ -731,6 +720,28 @@
       "user_agent": "",
       "category": "KURD TV",
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzOe2p4bxb__Ui2rcu1nLVYvCTU6wvX5IXjdqgIGGpNQ&s=10"
+    },
+    {
+      "title": "RANYA CITY",
+      "name": "RANYA CITY",
+      "stream_url": "https://avr.host247.net/Ranya/RanyaCity/playlist.m3u8",
+      "url": "https://avr.host247.net/Ranya/RanyaCity/playlist.m3u8",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "KURD TV",
+      "logo": "https://yt3.googleusercontent.com/jqtR8ojxyoOCfPdHdOxcgPhGmFG5kEuFMXzPrvJqfZ1Ae6VifXxjSlh4FKwGG6gwN-K-PzXS5A=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "title": "MMN SHOW",
+      "name": "MMN SHOW",
+      "stream_url": "http://mmn.mypsx.net:1935/live/mmnhddshow/playlist.m3u8",
+      "url": "http://mmn.mypsx.net:1935/live/mmnhddshow/playlist.m3u8",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "KURD TV",
+      "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17737280.png?v=4"
     },
     {
       "title": "MMN ACTION",
@@ -753,17 +764,6 @@
       "user_agent": "",
       "category": "KURD TV",
       "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17737281.png?v=4"
-    },
-    {
-      "title": "RANYA CITY",
-      "name": "RANYA CITY",
-      "stream_url": "https://avr.host247.net/Ranya/RanyaCity/playlist.m3u8",
-      "url": "https://avr.host247.net/Ranya/RanyaCity/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "KURD TV",
-      "logo": "https://yt3.googleusercontent.com/jqtR8ojxyoOCfPdHdOxcgPhGmFG5kEuFMXzPrvJqfZ1Ae6VifXxjSlh4FKwGG6gwN-K-PzXS5A=s900-c-k-c0x00ffffff-no-rj"
     },
     {
       "title": "MMN Documentary",
