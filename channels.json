@@ -656,6 +656,17 @@
       "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17737280.png?v=4"
     },
     {
+      "title": "RENG Music",
+      "name": "RENG Music",
+      "stream_url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/601484.ts",
+      "url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/601484.ts",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "KURD TV",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpPO4CmIzr-FvK_msNUFNWouQpwDF1krqnL-Sv9LdplA&s=10"
+    },
+    {
       "title": "MMN DRAMA",
       "name": "MMN DRAMA",
       "stream_url": "http://mmn.mypsx.net:1935/live/mmnhddrama/playlist.m3u8",
@@ -698,17 +709,6 @@
       "user_agent": "",
       "category": "KURD TV",
       "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17804153.png?v=4"
-    },
-    {
-      "title": "RENG Music",
-      "name": "RENG Music",
-      "stream_url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/601484.ts",
-      "url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/601484.ts",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "KURD TV",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpPO4CmIzr-FvK_msNUFNWouQpwDF1krqnL-Sv9LdplA&s=10"
     },
     {
       "title": "MMN QURAN ",
