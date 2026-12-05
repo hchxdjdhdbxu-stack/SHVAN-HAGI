@@ -1041,6 +1041,17 @@
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ32NgzcFNew5CpHfxK_5ITuz9Y6glQ-_167JCjUz_OAkdglicnLmN68Yo&s"
     },
     {
+      "title": "Rasan HD",
+      "name": "Rasan HD",
+      "stream_url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/601452.ts",
+      "url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/601452.ts",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "KURD TV",
+      "logo": ""
+    },
+    {
       "title": "Zagros 24",
       "name": "Zagros 24",
       "stream_url": "https://ameditv.ai.studio/api/proxy?url=http%3A%2F%2Fhlspackager.akamaized.net%2Flive%2FDB%2FZAGROS_24%2FHLS%2FZAGROS_24-avc1_2500000%3D10002%2Cmp4a_128000%3D20000.m3u8",
@@ -1061,17 +1072,6 @@
       "user_agent": "",
       "category": "KURD TV",
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTME8Y15tKeXvHVh7lTLoA89BbXTJA-XtvwM3fLiQ8Jmg&s=10"
-    },
-    {
-      "title": "Rasan HD",
-      "name": "Rasan HD",
-      "stream_url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/601452.ts",
-      "url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/601452.ts",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "KURD TV",
-      "logo": ""
     },
     {
       "title": "IRAQIA KURDÎ",
