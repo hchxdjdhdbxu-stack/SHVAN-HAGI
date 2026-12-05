@@ -1085,17 +1085,6 @@
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuzhdb2ryVs7lGmwOwLYYq3MSz6K9fo-TFI6ljRxK1vw&s=10"
     },
     {
-      "title": "RENG Music",
-      "name": "RENG Music",
-      "stream_url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/601484.ts",
-      "url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/601484.ts",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "KURD TV",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpPO4CmIzr-FvK_msNUFNWouQpwDF1krqnL-Sv9LdplA&s=10"
-    },
-    {
       "title": "One World",
       "name": "One World",
       "stream_url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/601483.ts",
@@ -1105,6 +1094,17 @@
       "user_agent": "",
       "category": "KURD TV",
       "logo": "https://www.appcreator24.com/srv/imgs/cards/temp/1011.png?ts=1796510277955"
+    },
+    {
+      "title": "RENG Music",
+      "name": "RENG Music",
+      "stream_url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/601484.ts",
+      "url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/601484.ts",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "KURD TV",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpPO4CmIzr-FvK_msNUFNWouQpwDF1krqnL-Sv9LdplA&s=10"
     },
     {
       "title": "Duhok sport ",
