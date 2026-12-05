@@ -964,6 +964,17 @@
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjFdxFOeDKCvSstjs4J7O50if55xw5pcHGmaQLRYJDcw&s=10"
     },
     {
+      "title": "One World",
+      "name": "One World",
+      "stream_url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/601483.ts",
+      "url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/601483.ts",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "KURD TV",
+      "logo": "https://www.appcreator24.com/srv/imgs/cards/temp/1011.png?ts=1796510277955"
+    },
+    {
       "title": "Fox tv",
       "name": "Fox tv",
       "stream_url": "http://max4kcdn.com:8080/live/5161699711/3840575058/115338.m3u8",
@@ -1050,17 +1061,6 @@
       "user_agent": "",
       "category": "KURD TV",
       "logo": ""
-    },
-    {
-      "title": "One World",
-      "name": "One World",
-      "stream_url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/601483.ts",
-      "url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/601483.ts",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "KURD TV",
-      "logo": "https://www.appcreator24.com/srv/imgs/cards/temp/1011.png?ts=1796510277955"
     },
     {
       "title": "Zagros 24",
