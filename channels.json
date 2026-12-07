@@ -900,8 +900,8 @@
     {
       "title": "Infinity tv",
       "name": "Infinity tv",
-      "stream_url": "https://cdn.karwan.tv/infinity-tv/tracks-v1a1/mono.m3u8",
-      "url": "https://cdn.karwan.tv/infinity-tv/tracks-v1a1/mono.m3u8",
+      "stream_url": "http://familyplus.me:8080/live/32741457279124/72527616189843/891401.ts",
+      "url": "http://familyplus.me:8080/live/32741457279124/72527616189843/891401.ts",
       "referer": "",
       "drm_key": "",
       "user_agent": "",
