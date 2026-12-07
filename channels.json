@@ -1800,6 +1800,17 @@
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrgheq4ql1JPwPJCcqYaXBT9QS9OdgIRdd177laWnVrQ&s"
     },
     {
+      "title": "Alrabiaa",
+      "name": "Alrabiaa",
+      "stream_url": "http://rahmmax.org:2052/live/21116253178258/14909458224355/5285.ts",
+      "url": "http://rahmmax.org:2052/live/21116253178258/14909458224355/5285.ts",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "AR_SPORT",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHeoFBlrhzI-DBL5js2Ry3v2nPcsOaWo2rXuEkI5n9qQ&s=10"
+    },
+    {
       "title": "SHAHID HORROR",
       "name": "SHAHID HORROR",
       "stream_url": "http://shd-amg-fast.edgenextcdn.net/tx012/playlist.m3u8",
@@ -2051,17 +2062,6 @@
       "user_agent": "",
       "category": "الاخبار NEWS",
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4eD_ajA07xWjs0G8RLtJbilshBLQUpxoHv1VBmkLpLA&s"
-    },
-    {
-      "title": "Alrabiaa",
-      "name": "Alrabiaa",
-      "stream_url": "http://rahmmax.org:2052/live/21116253178258/14909458224355/5285.ts",
-      "url": "http://rahmmax.org:2052/live/21116253178258/14909458224355/5285.ts",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "الاخبار NEWS",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHeoFBlrhzI-DBL5js2Ry3v2nPcsOaWo2rXuEkI5n9qQ&s=10"
     },
     {
       "title": "F24 arabi",
