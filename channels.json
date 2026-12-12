@@ -5,5 +5,17 @@
     "vpn": true,
     "update_url": ""
   },
-  "channels": []
+  "channels": [
+    {
+      "title": "GRING",
+      "name": "GRING",
+      "stream_url": "https://www.image2url.com/r2/default/videos/1797081387412-892203e7-959e-4efb-b496-d6b067672500.mp4",
+      "url": "https://www.image2url.com/r2/default/videos/1797081387412-892203e7-959e-4efb-b496-d6b067672500.mp4",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "GENERAL",
+      "logo": ""
+    }
+  ]
 }
